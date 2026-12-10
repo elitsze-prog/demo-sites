@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Марина Соколова — свадебный фотограф в Санкт-Петербурге</title>
+<meta name="description" content="Свадебный фотограф Марина Соколова, Санкт-Петербург. Свадьбы, прогулки, портреты.">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="home">
+
+<header data-block="b1" class="site-head" data-shared="menu" data-name="Шапка и меню">
+  <a class="brand" href="index.html">
+    <span class="brand-name">Марина Соколова</span>
+    <span class="brand-role">свадебный фотограф, Санкт-Петербург</span>
+  </a>
+  <nav class="menu" aria-label="Разделы сайта">
+    <a href="portfolio.html">Портфолио</a>
+    <a href="prices.html">Услуги и цены</a>
+    <a href="index.html#reviews">Отзывы</a>
+    <a href="about.html">Обо мне</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
+</header>
+
+<main>
+
+  <section data-block="b2" class="hero" data-name="Обложка">
+    <div class="hero-media">
+      <video class="hero-video" src="pictures/hero-clip.mp4" poster="pictures/hero.jpg" width="854" height="480" autoplay muted loop playsinline aria-hidden="true"></video>
+    </div>
+    <div class="hero-inner">
+      <h1>Свадебный фотограф в Петербурге</h1>
+      <p>Свадьбы, прогулки и портреты.</p>
+      <div class="hero-actions">
+        <a class="btn" href="portfolio.html">Смотреть портфолио</a>
+        <a class="link-plain" href="prices.html">Услуги и цены</a>
+      </div>
+    </div>
+    <button class="hero-toggle" type="button" aria-label="Остановить видео в шапке">Пауза</button>
+    <script>
+      (function () {
+        var video = document.querySelector('.hero-video');
+        var button = document.querySelector('.hero-toggle');
+        if (!video || !button) return;
+        function label() {
+          var stopped = video.paused;
+          button.textContent = stopped ? 'Включить' : 'Пауза';
+          button.setAttribute('aria-label', stopped ? 'Включить видео в шапке' : 'Остановить видео в шапке');
+        }
+        button.addEventListener('click', function () {
+          if (video.paused) { video.play(); } else { video.pause(); }
+        });
+        video.addEventListener('play', label);
+        video.addEventListener('pause', label);
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { video.pause(); }
+        label();
+      })();
+    </script>
+  </section>
+
+  <section data-block="b8" class="block" id="reviews" data-name="Отзывы">
+    <div class="wrap">
+      <div class="series-head">
+        <h2>Отзывы</h2>
+      </div>
+      <ul class="quotes">
+        <li class="quote">
+          <p class="quote-text">«Марина поймала каждый момент, фотографии получили через две недели».</p>
+          <p class="quote-by">Анна и Пётр</p>
+        </li>
+        <li class="quote">
+          <p class="quote-text">«Было легко и спокойно, как с подругой».</p>
+          <p class="quote-by">Ольга</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section data-block="b3" class="block" data-name="Вступление">
+    <div class="wrap intro">
+      <p class="lede">Свадьбы, прогулки и портреты — три серии, три разных настроения.</p>
+      <p class="intro-side">Портфолио собрано в три серии. Посмотрите, какая вам ближе, и напишите — обсудим ваш день.</p>
+    </div>
+  </section>
+
+  <section data-block="b4" class="block" data-name="Серии">
+    <div class="wrap">
+      <div class="series-head">
+        <h2>Три серии</h2>
+        <p>Свадьба целиком, короткая прогулка по городу или портрет.</p>
+      </div>
+      <div class="teasers">
+        <a class="teaser" href="portfolio.html#weddings">
+          <img data-pic="p2" src="pictures/wed-a.jpg" alt="Жених и невеста на ступенях у воды" width="1000" height="1250">
+          <span class="teaser-cap">Свадьбы<span class="count">01</span></span>
+        </a>
+        <a class="teaser" href="portfolio.html#walks">
+          <img data-pic="p3" src="pictures/walk-a.jpg" alt="Пара идёт по набережной" width="1000" height="1250">
+          <span class="teaser-cap">Прогулки<span class="count">02</span></span>
+        </a>
+        <a class="teaser" href="portfolio.html#portraits">
+          <img data-pic="p4" src="pictures/port-a.jpg" alt="Портрет у окна в мягком свете" width="1000" height="1250">
+          <span class="teaser-cap">Портреты<span class="count">03</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section data-block="b5" class="block" data-name="Цены кратко">
+    <div class="wrap">
+      <h2>Съёмка</h2>
+      <ul class="price-list">
+        <li><span class="name">Свадебный день</span><span class="price">60 000 ₽</span></li>
+        <li><span class="name">Прогулка</span><span class="price">15 000 ₽</span></li>
+        <li><span class="name">Портрет</span><span class="price">8 000 ₽</span></li>
+      </ul>
+      <div class="prices-teaser-foot">
+        <a class="link-underline" href="prices.html">Все услуги и цены</a>
+      </div>
+    </div>
+  </section>
+
+  <section data-block="b6" class="block invite" data-name="Приглашение">
+    <div class="wrap">
+      <h2>Расскажите о своей свадьбе</h2>
+      <p>Напишите или позвоните — обсудим дату, место и то, как вы хотите видеть свой день.</p>
+      <div class="invite-links">
+        <a href="https://t.me/marina_photo">@marina_photo</a>
+        <a href="tel:+79111111111">+7 911 111-11-11</a>
+        <a href="mailto:marina@example.com">marina@example.com</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer data-block="b7" class="site-foot" data-shared="footer" data-name="Подвал">
+  <div class="foot-brand">
+    <span>Марина Соколова</span>
+    <small>свадебный фотограф, Санкт-Петербург</small>
+  </div>
+  <div class="foot-contacts">
+    <a href="tel:+79111111111">+7 911 111-11-11</a>
+    <a href="mailto:marina@example.com">marina@example.com</a>
+    <a href="https://t.me/marina_photo">@marina_photo</a>
+  </div>
+  <p class="foot-note">© 2026 Марина Соколова</p>
+</footer>
+
+</body>
+</html>
